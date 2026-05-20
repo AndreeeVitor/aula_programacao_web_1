@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login — Rick and Morty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="estilos/style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <nav id="menu">
+            <a href="index.html">
+                <img id="icon_logo" src="imgs/Rick_and_Morty.svg" alt="Logo Rick and Morty">
+            </a>
+            <div id="nav-links">
+                <div class="nav-item">
+                    <a href="#">Merchandising</a>
+                    <div class="submenu">
+                        <a href="#">Camisetas</a>
+                        <a href="#">Canecas</a>
+                        <a href="#">Pôsteres</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="#">Episódios</a>
+                    <div class="submenu">
+                        <a href="#">Temporada 1</a>
+                        <a href="#">Temporada 2</a>
+                        <a href="#">Temporada 3</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="#">Personagens</a>
+                    <div class="submenu">
+                        <a href="#">Rick Sanchez</a>
+                        <a href="#">Morty Smith</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="#">Sobre</a>
+                </div>
+                <div class="nav-item">
+                    <a href="#">Contato</a>
+                </div>
+                <div class="nav-item">
+                    <a href="login.html" class="active-link">Login</a>
+                </div>
+            </div>
+            <div id="area-usuario">
+                <span id="nao-autenticado">Usuário não autenticado</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main class="main-centralizado">
+        <div id="box_login">
+            <h2>Entrar</h2>
+
+            <div class="campo-form">
+                <label for="login">Login</label>
+                <input type="text" id="login" name="login" placeholder="Digite seu usuário" autocomplete="username">
+            </div>
+
+            <div class="campo-form">
+                <label for="senha">Senha</label>
+                <input type="password" id="senha" name="senha" placeholder="Digite sua senha" autocomplete="current-password">
+            </div>
+
+            <button id="btn-autenticar" class="btn-principal">Autenticar</button>
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer id="rodape">
+        <img src="imgs/adult-swim1-removebg-preview.png" alt="Adult Swim">
+        <div id="nomes-equipe">
+            Integrantes: Vitor André Pickler &nbsp;
+        </div>
+    </footer>
+
+</body>
+</html>

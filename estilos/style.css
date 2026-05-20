@@ -1,0 +1,443 @@
+/* ============================================
+   Reset e base
+   ============================================ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Montserrat", sans-serif;
+}
+
+body {
+    background-color: rgb(26, 26, 26);
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ============================================
+   Cabeçalho fixo
+   ============================================ */
+header {
+    background-color: #000;
+    padding: 10px 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0, 255, 170, 0.15);
+}
+
+#menu {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+#icon_logo {
+    width: 180px;
+    display: block;
+}
+
+/* Nav links e submenus */
+#nav-links {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    flex-wrap: wrap;
+}
+
+#nav-links .nav-item {
+    position: relative;
+}
+
+#nav-links .nav-item > a {
+    display: block;
+    padding: 10px 15px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    font-size: 15px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+#nav-links .nav-item > a:hover {
+    color: #0fa;
+    text-shadow: 0 0 10px #0fa;
+}
+
+#nav-links .nav-item > a.active-link {
+    color: lime;
+}
+
+/* Submenu dropdown */
+.submenu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #111;
+    border: 1px solid #333;
+    border-radius: 8px;
+    min-width: 160px;
+    z-index: 999;
+    flex-direction: column;
+    padding: 5px 0;
+}
+
+.nav-item:hover .submenu {
+    display: flex;
+}
+
+.submenu a {
+    display: block;
+    padding: 10px 16px;
+    color: #ccc;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.submenu a:hover {
+    background-color: #222;
+    color: #0fa;
+}
+
+/* Área do usuário (lado direito do header) */
+#area-usuario {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 14px;
+}
+
+#nao-autenticado {
+    color: #aaa;
+    font-style: italic;
+    white-space: nowrap;
+}
+
+#link-usuario {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+#foto-usuario {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    border: 2px solid #0fa;
+    object-fit: cover;
+    background: #222;
+}
+
+#nome-usuario {
+    color: #0fa;
+}
+
+#btn-logout {
+    background: transparent;
+    border: 1px solid #555;
+    color: #aaa;
+    padding: 5px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 13px;
+    transition: 0.2s;
+}
+
+#btn-logout:hover {
+    border-color: #f55;
+    color: #f55;
+}
+
+/* ============================================
+   Conteúdo principal (padding para header/footer fixos)
+   ============================================ */
+main {
+    flex: 1;
+    padding-top: 80px;
+    padding-bottom: 70px;
+}
+
+/* ============================================
+   Index — seções de conteúdo
+   ============================================ */
+.secao {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 50px 30px;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.secao p {
+    font-size: 18px;
+    color: #ddd;
+    max-width: 550px;
+    line-height: 1.7;
+}
+
+.secao img {
+    border-radius: 16px;
+    width: 350px;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+/* ============================================
+   Rodapé fixo
+   ============================================ */
+footer {
+    background-color: #000;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 12px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #222;
+    z-index: 1000;
+}
+
+footer img {
+    height: 35px;
+}
+
+#nomes-equipe {
+    color: #666;
+    font-size: 12px;
+    text-align: right;
+}
+
+/* ============================================
+   Login
+   ============================================ */
+#box_login {
+    background-color: #0d0d0d;
+    border: 1px solid #222;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 420px;
+    padding: 48px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 0 40px rgba(0, 255, 170, 0.08);
+}
+
+#box_login h2 {
+    text-align: center;
+    color: #0fa;
+    font-size: 22px;
+    margin-bottom: 8px;
+}
+
+.campo-form {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.campo-form label {
+    color: #aaa;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.campo-form input,
+.campo-form select,
+.campo-form textarea {
+    background-color: #1a1a1a;
+    border: 1px solid #333;
+    border-radius: 8px;
+    color: white;
+    padding: 10px 14px;
+    font-size: 15px;
+    outline: none;
+    transition: border-color 0.3s;
+}
+
+.campo-form input:focus,
+.campo-form select:focus,
+.campo-form textarea:focus {
+    border-color: #0fa;
+}
+
+.campo-form select option {
+    background-color: #1a1a1a;
+}
+
+.campo-form textarea {
+    resize: vertical;
+    min-height: 80px;
+}
+
+/* Radio/Checkbox dentro de campo-form */
+.radio-group,
+.checkbox-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-top: 4px;
+}
+
+.radio-group label,
+.checkbox-group label {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    color: #ccc;
+    font-size: 14px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.radio-group input,
+.checkbox-group input {
+    width: auto;
+    padding: 0;
+    accent-color: #0fa;
+}
+
+/* Botão principal */
+.btn-principal {
+    background-color: #0fa;
+    color: #000;
+    border: none;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    width: 100%;
+    margin-top: 8px;
+}
+
+.btn-principal:hover {
+    background-color: #00cc88;
+    box-shadow: 0 0 20px rgba(0, 255, 170, 0.4);
+}
+
+/* Centro do main para login */
+.main-centralizado {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 150px);
+    padding: 20px;
+}
+
+/* ============================================
+   Cadastro — painel de tema
+   ============================================ */
+#painel-tema {
+    background: #111;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 14px 20px;
+    margin-bottom: 10px;
+}
+
+#painel-tema p {
+    color: #888;
+    font-size: 13px;
+    margin-bottom: 10px;
+}
+
+.form-cadastro {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+/* ============================================
+   Caixa de formulário (cadastro/login container)
+   ============================================ */
+.box-form {
+    background-color: #0d0d0d;
+    border: 1px solid #222;
+    border-radius: 20px;
+    width: 100%;
+    max-width: 600px;
+    padding: 48px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    box-shadow: 0 0 40px rgba(0, 255, 170, 0.08);
+}
+
+.box-form h2 {
+    text-align: center;
+    color: #0fa;
+    font-size: 22px;
+}
+
+/* ============================================
+   Responsividade
+   ============================================ */
+@media (max-width: 768px) {
+    #icon_logo {
+        width: 130px;
+    }
+
+    #nav-links .nav-item > a {
+        font-size: 13px;
+        padding: 8px 10px;
+    }
+
+    .secao {
+        flex-direction: column;
+        padding: 30px 20px;
+    }
+
+    .secao img {
+        width: 100%;
+    }
+
+    .box-form,
+    #box_login {
+        padding: 30px 20px;
+    }
+
+    footer {
+        flex-direction: column;
+        gap: 6px;
+        padding: 8px 14px;
+    }
+
+    #nomes-equipe {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    #menu {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #area-usuario {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    #nav-links {
+        width: 100%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}

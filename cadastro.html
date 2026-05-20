@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cadastro — Rick and Morty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="estilos/style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- CABEÇALHO -->
+    <header>
+        <nav id="menu">
+            <a href="index.html">
+                <img id="icon_logo" src="imgs/Rick_and_Morty.svg" alt="Logo Rick and Morty">
+            </a>
+            <div id="nav-links">
+                <div class="nav-item">
+                    <a href="#">Merchandising</a>
+                    <div class="submenu">
+                        <a href="#">Camisetas</a>
+                        <a href="#">Canecas</a>
+                        <a href="#">Pôsteres</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="#">Episódios</a>
+                    <div class="submenu">
+                        <a href="#">Temporada 1</a>
+                        <a href="#">Temporada 2</a>
+                        <a href="#">Temporada 3</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="#">Personagens</a>
+                    <div class="submenu">
+                        <a href="#">Rick Sanchez</a>
+                        <a href="#">Morty Smith</a>
+                    </div>
+                </div>
+                <div class="nav-item">
+                    <a href="#">Sobre</a>
+                </div>
+                <div class="nav-item">
+                    <a href="#">Contato</a>
+                </div>
+                <div class="nav-item">
+                    <a href="login.html" class="active-link">Login</a>
+                </div>
+            </div>
+            <div id="area-usuario">
+                <span id="nao-autenticado">Usuário não autenticado</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- CONTEÚDO -->
+    <main class="main-centralizado">
+        <div class="box-form">
+            <h2>Cadastro de Usuário</h2>
+
+            <!-- Seletor de tema -->
+            <div id="painel-tema">
+                <p>Aparência do formulário:</p>
+                <div class="radio-group">
+                    <label>
+                        <input type="radio" name="tema" value="default" checked> Default
+                    </label>
+                    <label>
+                        <input type="radio" name="tema" value="custom"> Custom
+                    </label>
+                </div>
+            </div>
+
+            <!-- Formulário de cadastro -->
+            <div class="form-cadastro">
+
+                <!-- Campo 1: Nome (text) -->
+                <div class="campo-form">
+                    <label for="nome">Nome completo</label>
+                    <input type="text" id="nome" name="nome" placeholder="Digite seu nome completo">
+                </div>
+
+                <!-- Campo 2: E-mail (email) -->
+                <div class="campo-form">
+                    <label for="email">E-mail</label>
+                    <input type="email" id="email" name="email" placeholder="exemplo@email.com">
+                </div>
+
+                <!-- Campo 3: Data de nascimento (date) -->
+                <div class="campo-form">
+                    <label for="nascimento">Data de nascimento</label>
+                    <input type="date" id="nascimento" name="nascimento">
+                </div>
+
+                <!-- Campo 4: Personagem favorito (select) -->
+                <div class="campo-form">
+                    <label for="personagem">Personagem favorito</label>
+                    <select id="personagem" name="personagem">
+                        <option value="">Selecione...</option>
+                        <option value="rick">Rick Sanchez</option>
+                        <option value="morty">Morty Smith</option>
+                        <option value="beth">Beth Smith</option>
+                        <option value="summer">Summer Smith</option>
+                        <option value="jerry">Jerry Smith</option>
+                        <option value="birdperson">Birdperson</option>
+                    </select>
+                </div>
+
+                <!-- Campo 5: Temporadas que assistiu (checkbox) -->
+                <div class="campo-form">
+                    <label>Temporadas que já assistiu</label>
+                    <div class="checkbox-group">
+                        <label><input type="checkbox" name="temporada" value="1"> T1</label>
+                        <label><input type="checkbox" name="temporada" value="2"> T2</label>
+                        <label><input type="checkbox" name="temporada" value="3"> T3</label>
+                        <label><input type="checkbox" name="temporada" value="4"> T4</label>
+                        <label><input type="checkbox" name="temporada" value="5"> T5</label>
+                        <label><input type="checkbox" name="temporada" value="6"> T6+</label>
+                    </div>
+                </div>
+
+                <!-- Campo 6: Comentário (textarea) -->
+                <div class="campo-form">
+                    <label for="comentario">Comentário / Bio</label>
+                    <textarea id="comentario" name="comentario" placeholder="Fale um pouco sobre você..."></textarea>
+                </div>
+
+                <!-- Botão submit -->
+                <button type="submit" class="btn-principal">Enviar Cadastro</button>
+
+            </div>
+        </div>
+    </main>
+
+    <!-- RODAPÉ -->
+    <footer id="rodape">
+        <img src="imgs/adult-swim1-removebg-preview.png" alt="Adult Swim">
+        <div id="nomes-equipe">
+            Integrantes: Vitor André Pickler &nbsp;
+        </div>
+    </footer>
+
+</body>
+</html>
